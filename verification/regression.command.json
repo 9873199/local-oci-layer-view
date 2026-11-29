@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "D:\\hc\\userFeedback\\cache\\go\\pkg\\mod\\golang.org\\toolchain@v0.0.1-go1.26.8.windows-amd64\\bin\\go.exe",
+    "test",
+    "-p=2",
+    "-count=1",
+    "-json",
+    "./syft/oci",
+    "./syft/source/ocisource",
+    "./syft/source",
+    "./syft/file"
+  ],
+  "cwd": "D:\\hc\\userFeedback\\cache\\r43-20261129",
+  "exit_code": 0
+}

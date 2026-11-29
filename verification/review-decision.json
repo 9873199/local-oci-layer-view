@@ -1,0 +1,11 @@
+{
+  "score": 3,
+  "feedback": "同一层的新文件和whiteout标记换个顺序，最终视图就变了：标记在前面时能读到新内容，放在后面时文件却消失了。layer.go只提前处理opaque，普通whiteout仍按tar顺序删除，把同层重建的文件也删掉了。新增重建测试把删除和重建放在不同层，没覆盖这个顺序问题，会让最终文件视图漏项。",
+  "regression_passed_including_subtests": 97,
+  "independent_passed": 8,
+  "independent_failed": 1,
+  "code_evidence": "syft/oci/layer.go::applyLayer pre-applies only opaque markers; ordinary whiteout calls removeVisiblePrefix during the sequential entry loop and can remove an already-added same-layer file",
+  "process_evidence": "syft/oci/view_test.go::TestViewWhiteoutAndRecreate uses separate lower-file, whiteout and new-file layers, missing ordinary whiteout ordering within a layer",
+  "failure_witness": "contract/ordering-result-initial.json",
+  "source_unchanged": true
+}

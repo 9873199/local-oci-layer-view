@@ -1,0 +1,41 @@
+{"Time":"2026-11-29T08:11:48.3791049+08:00","Action":"start","Package":"local/oci-contract"}
+{"Time":"2026-11-29T08:11:48.7086824+08:00","Action":"run","Package":"local/oci-contract","Test":"TestUpperFileOverridesLower"}
+{"Time":"2026-11-29T08:11:48.7086824+08:00","Action":"output","Package":"local/oci-contract","Test":"TestUpperFileOverridesLower","Output":"=== RUN   TestUpperFileOverridesLower\n"}
+{"Time":"2026-11-29T08:11:48.7450005+08:00","Action":"output","Package":"local/oci-contract","Test":"TestUpperFileOverridesLower","Output":"--- PASS: TestUpperFileOverridesLower (0.04s)\n"}
+{"Time":"2026-11-29T08:11:48.7450005+08:00","Action":"pass","Package":"local/oci-contract","Test":"TestUpperFileOverridesLower","Elapsed":0.04}
+{"Time":"2026-11-29T08:11:48.7460161+08:00","Action":"run","Package":"local/oci-contract","Test":"TestWhiteoutDeletesLowerMember"}
+{"Time":"2026-11-29T08:11:48.7460161+08:00","Action":"output","Package":"local/oci-contract","Test":"TestWhiteoutDeletesLowerMember","Output":"=== RUN   TestWhiteoutDeletesLowerMember\n"}
+{"Time":"2026-11-29T08:11:48.7802891+08:00","Action":"output","Package":"local/oci-contract","Test":"TestWhiteoutDeletesLowerMember","Output":"--- PASS: TestWhiteoutDeletesLowerMember (0.04s)\n"}
+{"Time":"2026-11-29T08:11:48.7802891+08:00","Action":"pass","Package":"local/oci-contract","Test":"TestWhiteoutDeletesLowerMember","Elapsed":0.04}
+{"Time":"2026-11-29T08:11:48.7802891+08:00","Action":"run","Package":"local/oci-contract","Test":"TestWhiteoutBeforeRecreationPreservesUpper"}
+{"Time":"2026-11-29T08:11:48.7802891+08:00","Action":"output","Package":"local/oci-contract","Test":"TestWhiteoutBeforeRecreationPreservesUpper","Output":"=== RUN   TestWhiteoutBeforeRecreationPreservesUpper\n"}
+{"Time":"2026-11-29T08:11:48.852014+08:00","Action":"output","Package":"local/oci-contract","Test":"TestWhiteoutBeforeRecreationPreservesUpper","Output":"--- PASS: TestWhiteoutBeforeRecreationPreservesUpper (0.06s)\n"}
+{"Time":"2026-11-29T08:11:48.852014+08:00","Action":"pass","Package":"local/oci-contract","Test":"TestWhiteoutBeforeRecreationPreservesUpper","Elapsed":0.06}
+{"Time":"2026-11-29T08:11:48.852014+08:00","Action":"run","Package":"local/oci-contract","Test":"TestWhiteoutOrderingDoesNotDeleteSameLayerFile"}
+{"Time":"2026-11-29T08:11:48.8530161+08:00","Action":"output","Package":"local/oci-contract","Test":"TestWhiteoutOrderingDoesNotDeleteSameLayerFile","Output":"=== RUN   TestWhiteoutOrderingDoesNotDeleteSameLayerFile\n"}
+{"Time":"2026-11-29T08:11:48.9542304+08:00","Action":"output","Package":"local/oci-contract","Test":"TestWhiteoutOrderingDoesNotDeleteSameLayerFile","Output":"    contract_test.go:35: ordinary whiteout applies only to lower layers; first=\"new\"/\u003cnil\u003e last=\"\"/path not found in final OCI image view: /etc/config\n"}
+{"Time":"2026-11-29T08:11:48.9976791+08:00","Action":"output","Package":"local/oci-contract","Test":"TestWhiteoutOrderingDoesNotDeleteSameLayerFile","Output":"--- FAIL: TestWhiteoutOrderingDoesNotDeleteSameLayerFile (0.14s)\n"}
+{"Time":"2026-11-29T08:11:48.9976791+08:00","Action":"fail","Package":"local/oci-contract","Test":"TestWhiteoutOrderingDoesNotDeleteSameLayerFile","Elapsed":0.14}
+{"Time":"2026-11-29T08:11:48.9976791+08:00","Action":"run","Package":"local/oci-contract","Test":"TestOpaqueMarkerPreservesSameLayerChildren"}
+{"Time":"2026-11-29T08:11:48.9976791+08:00","Action":"output","Package":"local/oci-contract","Test":"TestOpaqueMarkerPreservesSameLayerChildren","Output":"=== RUN   TestOpaqueMarkerPreservesSameLayerChildren\n"}
+{"Time":"2026-11-29T08:11:49.0517965+08:00","Action":"output","Package":"local/oci-contract","Test":"TestOpaqueMarkerPreservesSameLayerChildren","Output":"--- PASS: TestOpaqueMarkerPreservesSameLayerChildren (0.05s)\n"}
+{"Time":"2026-11-29T08:11:49.0517965+08:00","Action":"pass","Package":"local/oci-contract","Test":"TestOpaqueMarkerPreservesSameLayerChildren","Elapsed":0.05}
+{"Time":"2026-11-29T08:11:49.0517965+08:00","Action":"run","Package":"local/oci-contract","Test":"TestDirectoryReplacesFile"}
+{"Time":"2026-11-29T08:11:49.0517965+08:00","Action":"output","Package":"local/oci-contract","Test":"TestDirectoryReplacesFile","Output":"=== RUN   TestDirectoryReplacesFile\n"}
+{"Time":"2026-11-29T08:11:49.0721674+08:00","Action":"output","Package":"local/oci-contract","Test":"TestDirectoryReplacesFile","Output":"--- PASS: TestDirectoryReplacesFile (0.02s)\n"}
+{"Time":"2026-11-29T08:11:49.0721674+08:00","Action":"pass","Package":"local/oci-contract","Test":"TestDirectoryReplacesFile","Elapsed":0.02}
+{"Time":"2026-11-29T08:11:49.0721674+08:00","Action":"run","Package":"local/oci-contract","Test":"TestPathsAreResolvedInVirtualRoot"}
+{"Time":"2026-11-29T08:11:49.0721674+08:00","Action":"output","Package":"local/oci-contract","Test":"TestPathsAreResolvedInVirtualRoot","Output":"=== RUN   TestPathsAreResolvedInVirtualRoot\n"}
+{"Time":"2026-11-29T08:11:49.1003911+08:00","Action":"output","Package":"local/oci-contract","Test":"TestPathsAreResolvedInVirtualRoot","Output":"--- PASS: TestPathsAreResolvedInVirtualRoot (0.02s)\n"}
+{"Time":"2026-11-29T08:11:49.1003911+08:00","Action":"pass","Package":"local/oci-contract","Test":"TestPathsAreResolvedInVirtualRoot","Elapsed":0.02}
+{"Time":"2026-11-29T08:11:49.1003911+08:00","Action":"run","Package":"local/oci-contract","Test":"TestUnresolvedLinkIsNotDeletion"}
+{"Time":"2026-11-29T08:11:49.1003911+08:00","Action":"output","Package":"local/oci-contract","Test":"TestUnresolvedLinkIsNotDeletion","Output":"=== RUN   TestUnresolvedLinkIsNotDeletion\n"}
+{"Time":"2026-11-29T08:11:49.1915523+08:00","Action":"output","Package":"local/oci-contract","Test":"TestUnresolvedLinkIsNotDeletion","Output":"--- PASS: TestUnresolvedLinkIsNotDeletion (0.09s)\n"}
+{"Time":"2026-11-29T08:11:49.1915523+08:00","Action":"pass","Package":"local/oci-contract","Test":"TestUnresolvedLinkIsNotDeletion","Elapsed":0.09}
+{"Time":"2026-11-29T08:11:49.1915523+08:00","Action":"run","Package":"local/oci-contract","Test":"TestProvenanceUsesVisibleContentDigest"}
+{"Time":"2026-11-29T08:11:49.1915523+08:00","Action":"output","Package":"local/oci-contract","Test":"TestProvenanceUsesVisibleContentDigest","Output":"=== RUN   TestProvenanceUsesVisibleContentDigest\n"}
+{"Time":"2026-11-29T08:11:49.2151459+08:00","Action":"output","Package":"local/oci-contract","Test":"TestProvenanceUsesVisibleContentDigest","Output":"--- PASS: TestProvenanceUsesVisibleContentDigest (0.02s)\n"}
+{"Time":"2026-11-29T08:11:49.2151459+08:00","Action":"pass","Package":"local/oci-contract","Test":"TestProvenanceUsesVisibleContentDigest","Elapsed":0.02}
+{"Time":"2026-11-29T08:11:49.2151459+08:00","Action":"output","Package":"local/oci-contract","Output":"FAIL\n"}
+{"Time":"2026-11-29T08:11:49.2792397+08:00","Action":"output","Package":"local/oci-contract","Output":"FAIL\tlocal/oci-contract\t0.900s\n"}
+{"Time":"2026-11-29T08:11:49.2792397+08:00","Action":"fail","Package":"local/oci-contract","Elapsed":0.9}

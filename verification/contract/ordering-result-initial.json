@@ -1,0 +1,1 @@
+{"late_visible_paths":["/etc"],"whiteout_first":"new","whiteout_first_error":null,"whiteout_last":"","whiteout_last_error":"path not found in final OCI image view: /etc/config"}
