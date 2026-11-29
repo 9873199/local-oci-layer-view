@@ -8,6 +8,7 @@ import (
 	"github.com/anchore/syft/syft/source/directorysource"
 	"github.com/anchore/syft/syft/source/filesource"
 	"github.com/anchore/syft/syft/source/ocimodelsource"
+	"github.com/anchore/syft/syft/source/ocisource"
 	"github.com/anchore/syft/syft/source/snapsource"
 	"github.com/anchore/syft/syft/source/stereoscopesource"
 )
@@ -29,8 +30,16 @@ func All(userInput string, cfg *Config) []collections.TaggedValue[source.Provide
 	return collections.TaggedValueSet[source.Provider]{}.
 		// 1. try all specific, local sources first...
 
-		// --from file, dir, oci-archive, etc.
-		Join(stereoscopeProviders.Select(FileTag, DirTag)...).
+		// Local OCI layouts use Syft's layer-aware virtual filesystem, which
+		// keeps final and historical path evidence tied to the exact platform
+		// manifest. Other local image formats continue through stereoscope.
+		Join(tagProvider(ocisource.NewSourceProvider(userInput, cfg.Platform, cfg.Exclude, cfg.Alias), FileTag, DirTag)).
+
+		// --from file, dir, oci-archive, etc. Local OCI directories are
+		// intentionally excluded here: the provider above is the single
+		// authority for that layout type, so a corrupt layer or unresolved
+		// link cannot silently fall through to a second, divergent view.
+		Join(stereoscopeProviders.Select(FileTag, DirTag).Remove(string(image.OciDirectorySource))...).
 
 		// --from snap (local only)
 		Join(tagProvider(snapsource.NewLocalSourceProvider(userInput, cfg.Exclude, cfg.DigestAlgorithms, cfg.Alias), SnapTag)).
